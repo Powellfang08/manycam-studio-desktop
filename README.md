@@ -62,3 +62,4 @@ Build one preset properly before you touch effects. Pick your webcam, screen, an
 Manycam and Manycam Studio Desktop are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and available tools can differ between releases.
 
 <!-- m:13fac7e99b -->
+
